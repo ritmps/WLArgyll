@@ -1,0 +1,182 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[      6734,        174]
+NotebookOptionsPosition[      5352,        144]
+NotebookOutlinePosition[      5752,        160]
+CellTagsIndexPosition[      5709,        157]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData["Quit"], "Input",
+ CellChangeTimes->{{3.985879302139823*^9, 3.98587930256304*^9}},
+ CellLabel->"In[16]:=",ExpressionUUID->"49febcab-daa6-47d0-bce2-17815c97d94a"],
+
+Cell[BoxData[
+ RowBox[{"<<", "Argyll.wl"}]], "Input",
+ CellChangeTimes->{{3.985877166866131*^9, 3.98587717125548*^9}, 
+   3.985878164042088*^9},
+ CellLabel->"In[1]:=",ExpressionUUID->"395ae6e3-d44f-44b4-87f2-e5a1721b9a78"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"$Debug", "=", "True"}], ";"}]], "Input",
+ CellChangeTimes->{{3.98587753167274*^9, 3.985877535856444*^9}},
+ CellLabel->"In[11]:=",ExpressionUUID->"0d1dec0f-ebf1-4170-8fef-dce969d1d1ea"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ArgyllRead", "[", "\"\<Ambient\>\"", "]"}]], "Input",
+ CellChangeTimes->{{3.985876110883847*^9, 3.985876120245593*^9}},
+ CellLabel->"In[2]:=",ExpressionUUID->"a587ae04-0470-42ca-a2dc-b698a36288b2"],
+
+Cell[BoxData[
+ RowBox[{"\[LeftAssociation]", 
+  RowBox[{
+   RowBox[{"\<\"XYZ\"\>", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{"135.18087`", ",", "147.013224`", ",", "126.277962`"}], "}"}]}], 
+   ",", 
+   RowBox[{"\<\"Yxy\"\>", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+     "147.013224`", ",", "0.3309427609902401`", ",", "0.3599101134105487`"}], 
+     "}"}]}], ",", 
+   RowBox[{"\<\"Lab\"\>", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{"115.899593`", ",", 
+      RowBox[{"-", "8.922547`"}], ",", 
+      RowBox[{"-", "3.087017`"}]}], "}"}]}], ",", 
+   RowBox[{"\<\"Luminance\"\>", "\[Rule]", "147.013224`"}], ",", 
+   RowBox[{"\<\"Units\"\>", "\[Rule]", "\<\"Lux\"\>"}], ",", 
+   RowBox[{"\<\"CCT\"\>", "\[Rule]", 
+    RowBox[{"Missing", "[", "]"}]}], ",", 
+   RowBox[{"\<\"Duv\"\>", "\[Rule]", 
+    RowBox[{"Missing", "[", "]"}]}]}], "\[RightAssociation]"}]], "Output",
+ CellChangeTimes->{3.985878694710123*^9, 3.985878790745832*^9, 
+  3.985878962439631*^9, 3.985879015162293*^9, 3.9858793144429283`*^9},
+ CellLabel->"Out[2]=",ExpressionUUID->"d02375a8-e459-4bd9-b7b2-1e0188258040"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ArgyllRead", "[", "]"}]], "Input",
+ CellChangeTimes->{{3.985876110883847*^9, 3.985876120245593*^9}, {
+  3.985877938808696*^9, 3.985877941751865*^9}, {3.985879025383831*^9, 
+  3.985879025950616*^9}},
+ CellLabel->"In[3]:=",ExpressionUUID->"25d98657-054b-48da-87ba-e395ae3c2fc7"],
+
+Cell[BoxData[
+ RowBox[{"\[LeftAssociation]", 
+  RowBox[{
+   RowBox[{"\<\"XYZ\"\>", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{"267.179291`", ",", "200.62919`", ",", "17.723179`"}], "}"}]}], ",", 
+   RowBox[{"\<\"Yxy\"\>", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+     "200.62919`", ",", "0.550281913644931`", ",", "0.4132154636424739`"}], 
+     "}"}]}], ",", 
+   RowBox[{"\<\"Lab\"\>", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{"130.303942`", ",", "71.666824`", ",", "132.461323`"}], "}"}]}], 
+   ",", 
+   RowBox[{"\<\"Luminance\"\>", "\[Rule]", "200.62919`"}], ",", 
+   RowBox[{"\<\"Units\"\>", "\[Rule]", "\<\"cd/m^2\"\>"}], ",", 
+   RowBox[{"\<\"CCT\"\>", "\[Rule]", "1821"}], ",", 
+   RowBox[{"\<\"Duv\"\>", "\[Rule]", "0.0014`"}]}], 
+  "\[RightAssociation]"}]], "Output",
+ CellChangeTimes->{3.9858791137811003`*^9, 3.9858793317369556`*^9},
+ CellLabel->"Out[3]=",ExpressionUUID->"90d686f6-c0d6-4720-8e6b-a9ae0dc46f41"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ArgyllRead", "[", "\"\<Projector\>\"", "]"}]], "Input",
+ CellChangeTimes->{{3.985879125565901*^9, 3.985879130854178*^9}},
+ CellLabel->"In[4]:=",ExpressionUUID->"3c8daebd-6269-4f02-bc21-1cbb960e997f"],
+
+Cell[BoxData[
+ RowBox[{"\[LeftAssociation]", 
+  RowBox[{
+   RowBox[{"\<\"XYZ\"\>", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{"84.094444`", ",", "79.782309`", ",", "57.094773`"}], "}"}]}], ",", 
+   RowBox[{"\<\"Yxy\"\>", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+     "79.782309`", ",", "0.38056687901046576`", ",", "0.3610524416616464`"}], 
+     "}"}]}], ",", 
+   RowBox[{"\<\"Lab\"\>", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{"91.587097`", ",", "13.978341`", ",", "8.581594`"}], "}"}]}], ",", 
+   RowBox[{"\<\"Luminance\"\>", "\[Rule]", "79.782309`"}], ",", 
+   RowBox[{"\<\"Units\"\>", "\[Rule]", "\<\"cd/m^2\"\>"}], ",", 
+   RowBox[{"\<\"CCT\"\>", "\[Rule]", "3872"}], ",", 
+   RowBox[{"\<\"Duv\"\>", "\[Rule]", 
+    RowBox[{"-", "0.0076`"}]}]}], "\[RightAssociation]"}]], "Output",
+ CellChangeTimes->{{3.9858791322743893`*^9, 3.985879141151038*^9}, 
+   3.9858793417357693`*^9},
+ CellLabel->"Out[4]=",ExpressionUUID->"d0872452-697e-4191-947b-3f105b079bf3"]
+}, Open  ]],
+
+Cell[BoxData["Quit"], "Input",
+ CellChangeTimes->{{3.985877390350162*^9, 3.985877390874462*^9}},
+ CellLabel->"In[3]:=",ExpressionUUID->"52af991a-ff2e-41f9-8e0b-e098ebc6344b"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.9858766231842003`*^9, 
+  3.98587662514625*^9}},ExpressionUUID->"971092a0-e9bd-40b2-a455-\
+e52183c540ff"]
+},
+WindowSize->{1402.5, 1260.75},
+WindowMargins->{{Automatic, 62.25}, {0, Automatic}},
+FrontEndVersion->"15.0 for Linux x86 (64-bit) (April 21, 2026)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"57f0d907-38a2-47d7-9f7f-54c89505d1d5"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[554, 20, 174, 2, 36, "Input",ExpressionUUID->"49febcab-daa6-47d0-bce2-17815c97d94a"],
+Cell[731, 24, 222, 4, 36, "Input",ExpressionUUID->"395ae6e3-d44f-44b4-87f2-e5a1721b9a78"],
+Cell[956, 30, 219, 4, 36, "Input",ExpressionUUID->"0d1dec0f-ebf1-4170-8fef-dce969d1d1ea"],
+Cell[CellGroupData[{
+Cell[1200, 38, 221, 3, 36, "Input",ExpressionUUID->"a587ae04-0470-42ca-a2dc-b698a36288b2"],
+Cell[1424, 43, 1085, 25, 67, "Output",ExpressionUUID->"d02375a8-e459-4bd9-b7b2-1e0188258040"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2546, 73, 300, 5, 36, "Input",ExpressionUUID->"25d98657-054b-48da-87ba-e395ae3c2fc7"],
+Cell[2849, 80, 926, 21, 67, "Output",ExpressionUUID->"90d686f6-c0d6-4720-8e6b-a9ae0dc46f41"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3812, 106, 223, 3, 36, "Input",ExpressionUUID->"3c8daebd-6269-4f02-bc21-1cbb960e997f"],
+Cell[4038, 111, 965, 21, 67, "Output",ExpressionUUID->"d0872452-697e-4191-947b-3f105b079bf3"]
+}, Open  ]],
+Cell[5018, 135, 174, 2, 36, "Input",ExpressionUUID->"52af991a-ff2e-41f9-8e0b-e098ebc6344b"],
+Cell[5195, 139, 153, 3, 36, "Input",ExpressionUUID->"971092a0-e9bd-40b2-a455-e52183c540ff"]
+}
+]
+*)
+
